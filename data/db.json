@@ -1,0 +1,35 @@
+{
+  "users": [
+    {
+      "id": "52dd5563-0b91-49ad-85c3-7439e69d7653",
+      "name": "Rifqi Osyi",
+      "email": "rifqiosyi27@gmail.com",
+      "password": "$2a$10$5vhPvpe6jl5al6RDvHeCyu8wUJl802wOAnarIlCF/ErJnB/pzWMBO",
+      "createdAt": "2026-04-28T01:31:51.145Z"
+    }
+  ],
+  "files": [
+    {
+      "id": "7e79dddb-b81f-4ec4-a008-40de68c25d5b",
+      "userId": "52dd5563-0b91-49ad-85c3-7439e69d7653",
+      "originalName": "script.pdf",
+      "filename": "a10d6db5-ad83-499c-a75a-88d787a9cf81.pdf",
+      "mimetype": "application/pdf",
+      "size": 124264,
+      "icon": "pdf",
+      "uploadedAt": "2026-04-28T01:32:34.834Z",
+      "description": "Frieren"
+    },
+    {
+      "id": "4e515e9c-941e-4e9e-928f-29ba103853cc",
+      "userId": "52dd5563-0b91-49ad-85c3-7439e69d7653",
+      "originalName": "docvault.zip",
+      "filename": "6ae7fabd-9a2c-4e7a-bbd5-2211ae6ec032.zip",
+      "mimetype": "application/x-zip-compressed",
+      "size": 37881,
+      "icon": "zip",
+      "uploadedAt": "2026-04-28T01:44:17.189Z",
+      "description": "DocVault"
+    }
+  ]
+}
